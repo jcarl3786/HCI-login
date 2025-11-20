@@ -1,0 +1,14 @@
+body {
+    background-image: linear-gradient(rgba(43, 245, 25, 0.774), rgba(85, 240, 116, 0.5))
+}
+
+.screen-container {
+    background-color: green;
+    background-image: url("assets/oooscillate.svg") ;
+}
+
+
+
+@media (width <= 768px) {
+
+}
